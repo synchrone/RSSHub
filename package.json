@@ -192,7 +192,7 @@
         "js-beautify": "2.0.3",
         "mockdate": "3.0.5",
         "msw": "3.0.3",
-        "node-network-devtools": "1.0.30",
+        "node-network-devtools": "2.0.0",
         "oxfmt": "0.73.0",
         "oxlint": "1.88.0",
         "oxlint-plugin-eslint": "1.88.0",
